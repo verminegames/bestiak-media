@@ -26,7 +26,7 @@
 <body>
 <img src="icone.png" alt="">
 <h1>Bestiak</h1>
-<p id="phrase">A read-aloud adventure game for ages 5 and up. The first region is free.</p>
+<p id="phrase">A read-aloud adventure game for ages 5 and up.</p>
 <a class="aller" id="aller" href="https://play.google.com/store/apps/details?id=com.mngamesconsole.bestiak">▶ <span id="bouton">Get it on Google Play</span></a>
 <a class="autre" id="autre" href="https://play.google.com/store/apps/details?id=com.mngamesconsole.bestiak">Open the Google Play page in the browser</a>
 <p class="petit" id="note">No ads, no subscription, no data collected.</p>
@@ -36,7 +36,7 @@
   var android = /Android/i.test(navigator.userAgent), mobile = android || /iPhone|iPad|iPod/i.test(navigator.userAgent);
   if (/^fr/i.test(navigator.language || '')) {
     document.documentElement.lang = 'fr';
-    document.getElementById('phrase').textContent = 'Un jeu d\u2019aventure lu \u00e0 voix haute, d\u00e8s 5 ans. La premi\u00e8re r\u00e9gion est gratuite.';
+    document.getElementById('phrase').textContent = 'Un jeu d\u2019aventure lu \u00e0 voix haute, d\u00e8s 5 ans.';
     document.getElementById('bouton').textContent = 'Disponible sur Google Play';
     document.getElementById('autre').textContent = 'Ouvrir la page Google Play dans le navigateur';
     document.getElementById('note').textContent = 'Ni publicit\u00e9, ni abonnement, ni donn\u00e9e collect\u00e9e.';
